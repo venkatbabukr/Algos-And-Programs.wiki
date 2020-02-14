@@ -17,4 +17,25 @@
 * Concurrency API improvements
 ### NashHorn Javascript Engine
 ### Other additions
+* forEach loop
 * java.util.Optional
+* Type annotations and repeating annotations
+# Functional Programming
+1. What are the different types of functional references?<br>
+   Ans: Four types of function references
+   * Reference by type - String::isEmpty, CompletableFuture::join
+   * Reference to function in object - System.out::println
+   * Reference to static functions - Math::abs
+   * Constructor references - HashMap::new
+# Java 8 new packages & classes to gloss over
+1. java.util.stream
+   * Collectors: counting(), reducing(), joining(), joining(CharSequence), toCollection(), toList(), toSet(), partitionBy(), toMap()
+   * Stream
+   * IntStream: of(Int), of(Int...), range(begin, end), rangeClosed(begin, end)
+   * LongStream: -do-
+   * DoubleStream: -do-
+2. java.util.function
+   * Function, BiFunction
+   * Consumer, BiConsumer
+   * Supplier, IntSupplier
+   * Predicate, BiPredicate, IntPredicate

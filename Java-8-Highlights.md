@@ -31,6 +31,13 @@
 1. java.util.stream
    * Collectors: counting(), reducing(), joining(), joining(CharSequence), toCollection(), toList(), toSet(), partitionBy(), toMap()
    * Stream
+     * peek
+     * filter, findFirst, findAny
+     * allMatch, anyMatch
+     * map, flatMap
+     * count, reduce, forEach
+     * collect, toArray
+     * parallel, sequential, sorted
    * IntStream: of(Int), of(Int...), range(begin, end), rangeClosed(begin, end)
    * LongStream: -do-
    * DoubleStream: -do-
